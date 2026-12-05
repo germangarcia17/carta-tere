@@ -45,7 +45,7 @@
     photo(s) {
       const n = s.imgs.length;
       const caps = s.caps || [];
-      const photos = `<div class="photos n${n}">${s.imgs.map((id, i) => pol(id, caps[i], 'anim')).join('')}</div>`;
+      const photos = `<div class="photos n${n}${s.spaced ? ' spaced' : ''}">${s.imgs.map((id, i) => pol(id, caps[i], 'anim')).join('')}</div>`;
       const layout = s.layout || (n === 1 ? 'split' : 'stack');
       if (layout === 'split') {
         return { html: `<div class="split ${s.dream ? 'dream' : ''} ${s.solo ? 'long' : ''}">${photos}<div class="txt">${s.html}${s.after || ''}</div></div>` };

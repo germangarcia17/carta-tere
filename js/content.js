@@ -40,7 +40,7 @@ window.SLIDES = [
     <h2 class="anim">Another hike with you!</h2>
     <p class="anim">Here we talked about addictions and why we came to NZ, and it was such a good talk on the way down!</p>` },
 
-  { type: 'photo', imgs: [24, 1], caps: ['first picture I took of you, on such an important day!', 'and our first picture together!'], layout: 'stack', html: '', after: `
+  { type: 'photo', imgs: [24, 1], spaced: true, caps: ['first picture I took of you, on such an important day!', 'and our first picture together!'], layout: 'stack', html: '', after: `
     <p class="anim">That day I saw you on that swing… and I just thought we were the most perfect thing I ever laid my eyes upon.</p>
     <p class="anim">I wish I could have a perfect picture of how you shined in that intimate moment that was just so special for both of us.</p>` },
 
@@ -95,7 +95,7 @@ window.SLIDES = [
     { img: 28, cap: 'and… finally… we became boyfriend and girlfriend! So happy!' },
   ] },
 
-  { type: 'photo', imgs: [31, 81, 69], layout: 'stack', html: '', after: `<h2 class="anim">We parted ways for our own trips for a few weeks…</h2>` },
+  { type: 'photo', imgs: [31, 81, 69, 'selfie'], layout: 'stack', html: '', after: `<h2 class="anim">We parted ways for our own trips for a few weeks…</h2>` },
 
   { type: 'photo', imgs: [41], html: `<h1 class="anim">And finally we were together!!!</h1>` },
 

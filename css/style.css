@@ -189,6 +189,9 @@ kbd {
 .photos.n3 .pol { --mh: 50vh; --mw: 27vw; }
 .photos.n4 .pol { --mh: 46vh; --mw: 21vw; }
 .photos .pol:nth-child(even) { margin-top: 3vh; }
+.photos.spaced { gap: 5vw; }
+.photos.spaced .pol { margin: 0; --mh: 36vh; --mw: 30vw; }
+.photos.spaced .pol:nth-child(even) { margin-top: 2vh; }
 
 .split { display: flex; align-items: center; justify-content: center; gap: 5vw; max-width: 1180px; width: 100%; }
 .split .photos { flex: none; }
@@ -404,8 +407,10 @@ body.first #back { display: none; }
   .scene-canvas { width: min(84vw, 520px); }
   .photos.n2 .pol { --mh: 34vh; --mw: 44vw; }
   .photos.n3 .pol { --mh: 30vh; --mw: 31vw; }
-  .photos.n4 .pol { --mh: 26vh; --mw: 24vw; }
+  .photos.n4 .pol { --mh: 24vh; --mw: 21vw; }
   .photos.n3 .pol, .photos.n4 .pol { padding: 6px 6px 18px; }
+  .photos.spaced { gap: 3vw; }
+  .photos.spaced .pol { --mh: 26vh; --mw: 38vw; }
   .stack .photos.n1 .pol { --mh: 36vh; --mw: 84vw; }
   .reveal .grid { flex-wrap: wrap; gap: 3vw 4vw; max-width: 94vw; }
   .reveal .grid .pol { --mh: 27vh; --mw: 36vw; padding: 6px 6px 8px; }
