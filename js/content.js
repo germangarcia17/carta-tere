@@ -159,14 +159,14 @@ window.SLIDES = [
   { type: 'photo', imgs: [13], dream: true, html: `<h1 class="anim">I want to see Mount Fuji with you</h1>` },
   { type: 'photo', imgs: [77], dream: true, html: `<h1 class="anim">I want to try panang curry with you in Thailand</h1>` },
   { type: 'photo', imgs: [37], dream: true, html: `<h1 class="anim">I want to ride a bike with you in Vietnam</h1>` },
-  { type: 'scene', scene: 'kathmandu', label: 'Kathmandu', html: `<h1 class="anim">I want to go to Kathmandu with you</h1>` },
-  { type: 'scene', scene: 'goldcoast', label: 'Gold Coast', html: `
+  { type: 'photo', imgs: ['kathmandu'], dream: true, html: `<h1 class="anim">I want to go to Kathmandu with you</h1>` },
+  { type: 'photo', imgs: ['goldcoast'], dream: true, html: `
     <h2 class="anim">I want to visit Australia with you and work there!</h2>
     <p class="anim">And know how it feels to get paid so much per hour!</p>
     <p class="hand big anim">I want to feel a long summer!</p>` },
-  { type: 'scene', scene: 'lombok', label: 'Lombok', html: `<h2 class="anim">I want to go to a tropical island like Lombok and see you enjoy doing more diving!</h2>` },
-  { type: 'scene', scene: 'china', label: 'Shanghai', html: `<h2 class="anim">I want to visit the futuristic and also the rural China with you!</h2>` },
-  { type: 'scene', scene: 'montblanc', label: 'Tour du Mont Blanc', html: `<h2 class="anim">To do the Tour du Mont Blanc next to you!</h2>` },
+  { type: 'photo', imgs: ['lombok'], dream: true, html: `<h2 class="anim">I want to go to a tropical island like Lombok and see you enjoy doing more diving!</h2>` },
+  { type: 'photo', imgs: ['china'], dream: true, html: `<h2 class="anim">I want to visit the futuristic and also the rural China with you!</h2>` },
+  { type: 'photo', imgs: ['montblanc'], dream: true, html: `<h2 class="anim">To do the Tour du Mont Blanc next to you!</h2>` },
   { type: 'scene', scene: 'gym', label: 'our gym', html: `<h1 class="anim">Also… you and me… here!</h1>` },
 
   { type: 'countries', list: ['Malaysia', 'Iceland', 'Norway', 'Slovakia', 'Greece', 'Italy', 'France', 'Costa Rica', 'Argentina', 'Chile', 'Ecuador', 'Kazakhstan', 'Georgia', 'Turkey', 'Morocco'] },

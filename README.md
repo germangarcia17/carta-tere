@@ -16,9 +16,9 @@ Just open `index.html` in a browser (double-click works), or publish it with Git
 ## Where to edit things
 - `js/content.js` → every text and photo of every slide, **and the final letter** (`window.LETTER`)
 - `img/` → the photos (`img/<number>.jpg`)
-- `js/pixel.js` → the pixel couple, hearts and the pixel scenes (Kathmandu, Gold Coast, Lombok, China, Mont Blanc, gym)
+- `js/pixel.js` → the pixel couple, hearts and the pixel gym scene (plus unused pixel scenes for Kathmandu, Gold Coast, Lombok, China and Mont Blanc)
 - `css/style.css` → colours and layout
 
 To use a real photo instead of a pixel scene, change e.g.
-`{ type: 'scene', scene: 'kathmandu', ... }` into `{ type: 'photo', imgs: [123], dream: true, ... }`
-and put the file at `img/123.jpg`.
+`{ type: 'scene', scene: 'gym', ... }` into `{ type: 'photo', imgs: ['gym'], dream: true, ... }`
+and put the file at `img/gym.jpg`.

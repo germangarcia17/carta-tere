@@ -12,7 +12,8 @@
   const walker = document.getElementById('walker');
   const counter = document.getElementById('count');
 
-  const rot = (seed, max) => ((((seed * 7919) % 97) / 96) * 2 - 1) * max;
+  const num = (v) => (typeof v === 'number' ? v : [...String(v)].reduce((a, c) => a * 31 + c.charCodeAt(0), 7) % 1000);
+  const rot = (seed, max) => ((((num(seed) * 7919) % 97) / 96) * 2 - 1) * max;
 
   const pol = (id, cap, extra) =>
     `<figure class="pol ${extra || ''}" style="--rot:${rot(id, 4).toFixed(1)}deg">
