@@ -3,8 +3,11 @@
 An interactive, pastel, pixel-art journey (a present + a letter).
 
 ## How to open it
-Just open `index.html` in a browser (double-click works), or publish it with GitHub Pages
-(Settings → Pages → Deploy from branch → `main` / root).
+Live at https://tg-nine-months-4hq7z.netlify.app (Netlify project `tg-nine-months-4hq7z`).
+Locally, just open `index.html` in a browser (double-click works).
+
+The invitation email is in `email/` (`invite.html` uses an inline image `cid:att0` = `email/couple.png`;
+`invite-copy-paste.html` has the image embedded, to open in a browser and copy into Gmail).
 
 ## How to move
 - **→**, **space** or **enter**: continue
