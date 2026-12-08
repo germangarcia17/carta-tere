@@ -147,7 +147,7 @@
             <p class="tap-hint">open it ♡</p>
           </div>
           <article class="paper" tabindex="0">
-            <p class="greet">${L.greeting}</p>
+            ${L.greeting ? `<p class="greet">${L.greeting}</p>` : ''}
             ${paras}
             <p class="sign">${L.signature.replace(/\n/g, '<br>')}</p>
             <div class="couple-slot" data-scale="mid"></div>

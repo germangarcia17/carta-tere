@@ -188,25 +188,38 @@ window.SLIDES = [
 ];
 
 /* ---------------------------------------------------------
-   The final letter. Germán: this is only a draft —
-   rewrite it with your own words, it is yours ♡
+   The final letter, written by Germán.
    Each line becomes a paragraph. Empty lines are ignored.
    --------------------------------------------------------- */
 window.LETTER = {
-  greeting: 'Má lásko, mi amor, my Tereza,',
+  greeting: '',
   body: `
-Nine months. It sounds like a short time, but when I look back at everything we have lived, it feels like a whole life. A life I didn't even know I was missing until that day in that living room.
+My mind has been wandering. Wondering about love. You, better than anyone, know this happens to my mind sometimes. And I don't think there is anything wrong with it, I just gotta use what I was born for, and I understand that it is this mind and nothing else that makes me the person writing these lines.
 
-Before you, I thought I knew what being happy was. Then you came, with your smile, your curiosity, your shyness in pictures and your bravery on top of mountains, and you showed me something completely new. You taught me what it means to count on someone, to miss someone, and to choose someone every single day.
+So, I have been wondering about love. Not just any kind, but the romantic, intense and dangerous love you can feel for some person, that includes the so-called butterflies, the dumb smiles for no reason and the feeling that everything is gonna be alright next to that person.
 
-We have been far from each other five times already, and every time it hurts. But every time we find our way back, I am more sure: it's you. It has been you since that day on the swing.
+From all the kinds of unexplainable love, this romantic one is the most impressive. Give a thought to it: to feel the caring need to be with someone, to protect, to help, to impress and to make some other human being feel good next to you. And you have nothing in common with that human being. You have never read each other's minds or found any red thread that brought you both together. It is a coincidence, where two different beings see something in each other that feels as magical as fairy tales, enough to make us think there is some kind of unexpected fate that plays with us to bring us together.
 
-Thank you for helping me when I am scared, for laughing with me underwater, for every coffee you rate, every hike, every bus and every quesadilla. Thank you for coming to Spain, for letting me into your Czech world, and for walking the Camino with that strong, stubborn heart of yours.
+It also brings the strongest emotions of them all, the highest of the peaks and the lowest of the lows. Emotions so potent they make mankind write a million songs in its name and write down how it feels in thousands of stories.
 
-I don't know exactly where we will live, or which country will be next. But I know who I want next to me when I find out.
+I know how our society has affected our idea of relationships. Choose one person. Have a good time. Move in together. Marry each other in a ceremony. Have kids. Be nice to each other, responsible, faithful. Until death do us part. Again. Choose one person, for life.
 
-This is only the beginning.
+Maybe I just don't have the mental broadness to see further than this schedule, but I am pretty sure I want to choose one person and no more. Because the person I choose is so impressive by herself, it's more than good enough to choose her for a whole life.
 
-I love you. More than any song ever managed to say.`,
-  signature: 'Yours, always,\nGermán',
+It turned out that I was born male. That I was attracted to girls for as long as I can remember. That I got interested in sports when I reached my teenage years. That I desired one woman and no more. That I didn't want to openly flirt and hang around girls like a fly. That I felt the urge to go really far across our blue planet and cross its vast surface in a plane. That the manager of the villa was Spanish, and that I walked through that red main door without looking back because they didn't hire me at a random marketing agency in Dunedin. That because of my previous and short stays in other woofings, I chose to stay in this one more than one month, which was usually enough. That I decided it was time to go to the gym again. All these small but crucial steps, plus all of the small and important steps that you took to be in the same time and space as me, too.
+
+All those coincidences have brought me what nowadays is my biggest source of joy. You, and the relationship I have with you. And that strange feeling of romantic love I talk about is nothing but the biggest present I have ever received from life. For it is not only luck to be able to feel love, and be loved, but to be able to see it grow, and last over time. And I hope this present lasts for the rest of my life, for which I will need plenty more luck.
+
+You have seen amazing sides of me. I can gladly say, and I believe without being too proud about it, that I behave nicely, respectfully, and I have a special focus on making people comfortable and giving each person a moment. That I care for others and for me, that I have plenty of good habits in my everyday life, and in my actions. I can proudly say that my mind works, for I would not be able to write this myself if this wasn't the case. That I am able to love and to put myself in the shoes of others, which is not such a common finding.
+
+You have also seen sad and annoying sides of me that no one else has. You have witnessed how easily distracted I get. How I forget and misunderstand. How I act proud like a king, and get grumpy like an old man. How I mess up. How I am lost sometimes, how I obsess over some stubborn ideas, or how I fail to communicate everything that is in my mind when I should.
+
+Not perfect, not a disaster. But I hope perfect enough to renew our contract today, on our nine months anniversary.
+
+I ask you to stay with me and by my side for years, to see us grow next to each other, make our dreams come true and support each other in the good and the bad, not knowing what is to come.
+
+For I love you as no one does. For I claim you as the woman I want to be with. For I promise my word is true, and my feelings are honest. For I see in you the closest thing to perfection, the best of humankind, and the best of whatever created us. For your eyes have no equal in beauty, your appearance has no match, your body no competitor except your own future version of it. For your empathy and care have no limits, your heart is as big as it gets, and you, oh you, are the most honest, kind, thoughtful and impressive human being I have met. For you have shown me too many times that you can see further than I do, that you can make the biggest of efforts for me and others, and that you are as wise as someone with a hundred lives could get.
+
+For I love you as you are. And I hope you do too. And I wish that anytime you need to remind yourself, you can read this line and know that you, only you, and forever you, hold my little Spanish heart.`,
+  signature: 'Germán',
 };
