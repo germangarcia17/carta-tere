@@ -194,9 +194,9 @@ window.SLIDES = [
 window.LETTER = {
   greeting: '',
   body: `
-My mind has been wandering. Wondering about love. You, better than anyone, know this happens to my mind sometimes. And I don't think there is anything wrong with it, I just gotta use what I was born for, and I understand that it is this mind and nothing else that makes me the person writing these lines.
+My mind has been wandering. Wondering about love. You, better than anyone, know this happens to my mind sometimes. And I don't think there is anything wrong with it, I just gotta use what I was born with, and I understand that it is this mind and nothing else that makes me the person writing these lines.
 
-So, I have been wondering about love. Not just any kind, but the romantic, intense and dangerous love you can feel for some person, that includes the so-called butterflies, the dumb smiles for no reason and the feeling that everything is gonna be alright next to that person.
+So, I have been wondering about love. Not just any kind, but the romantic, intense and dangerous love you can feel for some person, that includes the so-called butterflies, the dumb smiles for no reason and the feeling that everything is gonna be alright next to them.
 
 From all the kinds of unexplainable love, this romantic one is the most impressive. Give a thought to it: to feel the caring need to be with someone, to protect, to help, to impress and to make some other human being feel good next to you. And you have nothing in common with that human being. You have never read each other's minds or found any red thread that brought you both together. It is a coincidence, where two different beings see something in each other that feels as magical as fairy tales, enough to make us think there is some kind of unexpected fate that plays with us to bring us together.
 
@@ -220,6 +220,6 @@ I ask you to stay with me and by my side for years, to see us grow next to each 
 
 For I love you as no one does. For I claim you as the woman I want to be with. For I promise my word is true, and my feelings are honest. For I see in you the closest thing to perfection, the best of humankind, and the best of whatever created us. For your eyes have no equal in beauty, your appearance has no match, your body no competitor except your own future version of it. For your empathy and care have no limits, your heart is as big as it gets, and you, oh you, are the most honest, kind, thoughtful and impressive human being I have met. For you have shown me too many times that you can see further than I do, that you can make the biggest of efforts for me and others, and that you are as wise as someone with a hundred lives could get.
 
-For I love you as you are. And I hope you do too. And I wish that anytime you need to remind yourself, you can read this line and know that you, only you, and forever you, hold my little Spanish heart.`,
+For I love you as you are. And I hope you do too. And I wish that anytime you need to remind yourself, you can read these lines and know that you, only you, and forever you, hold my little Spanish heart.`,
   signature: 'Germán',
 };
