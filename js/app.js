@@ -150,6 +150,7 @@
             ${L.greeting ? `<p class="greet">${L.greeting}</p>` : ''}
             ${paras}
             <p class="sign">${L.signature.replace(/\n/g, '<br>')}</p>
+            <p class="the-end">The End</p>
             <div class="couple-slot" data-scale="mid"></div>
             <button class="restart" type="button">↺ start the journey again</button>
           </article>

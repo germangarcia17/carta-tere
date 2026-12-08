@@ -356,6 +356,12 @@ kbd {
 .paper p { font-size: inherit; line-height: inherit; margin: 0 0 38px; }
 .paper .greet { color: var(--accent); font-weight: 700; }
 .paper .sign { text-align: right; font-weight: 700; color: var(--accent); }
+.paper .the-end {
+  text-align: center; margin: 76px 0 22px; line-height: 1.1;
+  font-family: var(--serif); font-style: italic; font-weight: 400;
+  font-size: clamp(34px, 3.4vw, 46px); color: var(--ink);
+}
+.paper .the-end::before, .paper .the-end::after { content: '♡'; font-style: normal; font-size: .5em; color: var(--accent); vertical-align: middle; margin: 0 .6em; }
 .paper .couple-slot { display: flex; justify-content: center; margin: 10px 0 14px; }
 .restart {
   display: block; margin: 0 auto; border: 0; background: none; cursor: pointer;
